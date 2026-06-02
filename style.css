@@ -1,0 +1,396 @@
+@font-face {
+    font-family: reckless;
+    src: url(./RecklessCondensedS-TRIAL-Book.woff);
+}
+@font-face {
+    font-family: figtree;
+    src: url(./figtree_n4.3c0838aba1701047e60be6a99a1b0a40ce9b8419.woff2);
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #FBF9EB;
+    font-family: figtree, sans-serif;
+    overflow-x: hidden;
+}
+
+main .page1 {
+    width: 100%;
+    min-height: 100vh;
+    position: relative;
+}
+
+/* --- Promo Banner --- */
+.promo-banner {
+    width: 100%;
+    background-color: #2D2554;
+    color: #FFFEFB;
+    font-family: figtree, sans-serif;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-align: center;
+    padding: 0.6rem 1rem;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    text-transform: uppercase;
+}
+
+nav {
+    position: fixed;
+    top: 2.8rem;
+    left: 1rem;
+    width: calc(100% - 2rem);
+    background-color: #FFFEFB;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.8rem 1.2rem;
+    font-size: 0.85rem;
+    border-radius: 1.8rem;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+    z-index: 999;
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+nav #menuicon {
+    font-size: 1.8rem;
+    cursor: pointer;
+    color: #2D2554;
+    width: auto;
+    display: flex;
+    align-items: center;
+}
+
+nav .navpart1 {
+    display: none; /* Hidden on mobile first */
+    gap: 1.5rem;
+    font-size: 0.95rem;
+    font-family: figtree, sans-serif;
+    font-weight: 500;
+    align-items: center;
+}
+
+nav .navpart1 h3 {
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    color: #2D2554;
+    transition: color 0.25s ease;
+}
+
+nav .navpart1 h3:hover {
+    color: #E29B12;
+}
+
+nav .navpart1 h3 i {
+    font-size: 0.8rem;
+}
+
+nav .navpart1 h3 .star-icon {
+    color: #E29B12;
+    font-size: 0.9rem;
+    margin-left: 0.15rem;
+}
+
+nav .navpart2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav .navpart2 img {
+    height: 1.8rem;
+    width: auto;
+}
+
+nav .navpart3 {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 1.5rem;
+    font-family: figtree, sans-serif;
+}
+
+nav .navpart3 h3 {
+    display: none; /* Hidden on mobile first */
+    font-weight: 600;
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    cursor: pointer;
+    color: #2D2554;
+    transition: color 0.25s ease;
+}
+
+nav .navpart3 h3:hover {
+    color: #E29B12;
+}
+
+.cart-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.cart-container i {
+    font-size: 1.8rem;
+    color: #2D2554;
+    transition: transform 0.25s ease;
+}
+
+.cart-container:hover i {
+    transform: scale(1.08);
+}
+
+.cart-badge {
+    position: absolute;
+    top: -2px;
+    right: -8px;
+    background-color: #E29B12;
+    color: #FFFFFF;
+    font-family: figtree, sans-serif;
+    font-size: 0.65rem;
+    font-weight: 700;
+    min-width: 17px;
+    height: 17px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1.5px solid #FFFEFB;
+    padding-bottom: 1px;
+}
+
+/* --- Hero Section Mobile --- */
+#section1 {
+    height: 100vh;
+    width: 100%;
+    background-image: url(https://www.twoleavestea.com/cdn/shop/files/AlpineBerry_mobile.webp?v=1774284087&width=511);
+    background-size: cover;
+    background-position: center bottom;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 2rem 1.5rem 6.5rem 1.5rem;
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.2rem;
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+}
+
+#section1 h1 {
+    font-size: clamp(2.4rem, 8vw, 3.8rem);
+    color: #FFFEFB;
+    font-weight: 400;
+    line-height: 1.1;
+    text-align: center;
+    font-family: reckless, serif;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+#section1 p {
+    font-size: clamp(0.95rem, 3.5vw, 1.1rem);
+    color: #FFFEFB;
+    font-weight: 300;
+    line-height: 1.5;
+    font-family: figtree, sans-serif;
+    text-shadow: 0 1px 6px rgba(0, 0, 0, 0.1);
+    max-width: 420px;
+}
+
+#section1 button {
+    padding: 1.1rem 4rem;
+    background-color: #2D2554;
+    color: #FFFEFB;
+    font-family: figtree, sans-serif;
+    font-size: 1.05rem;
+    font-weight: 600;
+    border-radius: 2rem;
+    border: 1.5px solid #2D2554;
+    cursor: pointer;
+    margin-top: 0.5rem;
+    box-shadow: 0 4px 15px rgba(45, 37, 84, 0.15);
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+#section1 button:hover {
+    background-color: #FFFEFB;
+    color: #2D2554;
+    border-color: #FFFEFB;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 255, 255, 0.15);
+}
+
+/* --- Floating Bottom Controls --- */
+
+
+
+.scroll-down-btn{
+    left:80%;
+}
+.accessibility-btn, .scroll-down-btn {
+    width: 3.2rem;
+    height: 3.2rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    cursor: pointer;
+    pointer-events: auto;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.accessibility-btn {
+    background-color: #6BC0A6;
+    color: #FFFFFF;
+}
+
+.accessibility-btn i {
+    font-size: 1.6rem;
+}
+
+.accessibility-btn:hover {
+    transform: scale(1.08);
+    background-color: #5bb397;
+}
+
+.scroll-down-btn {
+    background-color: #2D2554;
+    color: #FFFEFB;
+}
+
+.scroll-down-btn i {
+    font-size: 1.5rem;
+}
+
+.scroll-down-btn:hover {
+    transform: scale(1.08) translateY(2px);
+    background-color: #1E163B;
+}
+
+/*tablet*/
+@media (min-width: 768px) {
+    .promo-banner {
+        padding: 0.8rem 1rem;
+        font-size: 0.8rem;
+    }
+
+    nav {
+        top: 3.5rem;
+        left: 2rem;
+        width: calc(100% - 4rem);
+        padding: 0.9rem 2rem;
+        border-radius: 2rem;
+    }
+
+    #section1 {
+        padding-bottom: 7.5rem;
+    }
+
+    .hero-content {
+        max-width: 600px;
+    }
+
+    .bottom-controls {
+        bottom: 2rem;
+        padding: 0 2rem;
+    }
+}
+/*laptop*/
+@media (min-width: 1024px) {
+    .promo-banner {
+        padding: 0.9rem 1rem;
+        font-size: 0.82rem;
+    }
+
+    nav {
+        top: 3.6rem;
+        left: 5%;
+        width: 90%;
+        border-radius: 1.4rem;
+        padding: 0.9rem 2.5rem;
+    }
+
+    nav #menuicon {
+        display: none; /* Hide hamburger menu on desktop */
+    }
+
+    nav .navpart1 {
+        display: flex; /* Show Left dropdown menus */
+        width: 38%;
+    }
+
+    nav .navpart2 {
+        width: 24%;
+    }
+
+    nav .navpart2 img {
+        height: 2.1rem;
+    }
+
+    nav .navpart3 {
+        width: 38%;
+        gap: 1.8rem;
+    }
+
+    nav .navpart3 h3 {
+        display: block; /* Show Right utility menus */
+    }
+
+    #section1 {
+        background-image: url(https://www.twoleavestea.com/cdn/shop/files/AlpineBerry.webp?v=1774284236);
+        background-position: 50% 10%;
+        align-items: flex-start;
+        justify-content: center;
+        padding: 0 6% 0 6%;
+    }
+
+    .hero-content {
+        align-items: flex-start;
+        text-align: left;
+        max-width: 520px;
+        gap: 1rem;
+    }
+
+    #section1 h1 {
+        text-align: left;
+        font-size: clamp(3.5rem, 6.5vw, 5.5rem);
+    }
+
+    #section1 p {
+        text-align: left;
+        font-size: 1.25rem;
+        max-width: 480px;
+    }
+
+    #section1 button {
+        align-self: flex-start;
+        margin-top: 0.6rem;
+        padding: 1.2rem 4.5rem;
+    }
+
+    .bottom-controls {
+        bottom: 2.5rem;
+        padding: 0 5%;
+    }
+}
